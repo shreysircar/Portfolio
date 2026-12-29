@@ -9,7 +9,9 @@ import {
   Server,
   Cpu,
   Wrench,
-  ArrowUpRight   // ADD THIS
+  ArrowUpRight,   // ADD THIS
+  Brain,
+  BrainCircuit
 } from "lucide-react";
 import { motion } from "framer-motion";
 import ProductCard from "@/components/ui/ProductCard";
@@ -241,11 +243,12 @@ I'm Shrey — a Computer Science undergrad who designs and builds scalable softw
 
 <div className="max-w-5xl divide-y divide-neutral-200">
   {[
+    { label: "AI & Intelligent Systems", icon: BrainCircuit },
     { label: "Web Engineering", icon: Monitor },
     { label: "Mobile Systems", icon: Smartphone },
-    { label: "Backend & Architecture", icon: Server },
+    { label: "Backend & System Architecture", icon: Server },
     { label: "Algorithms & Problem Solving", icon: Cpu },
-    { label: "Tooling & Collaboration", icon: Wrench },
+    { label: "Engineering Tools & Infrastructure", icon: Wrench },
   ].map(({ label, icon: Icon }) => (
     <button
       key={label}
@@ -344,66 +347,88 @@ className="
 >
   <div className="space-y-4 text-[14px] leading-relaxed">
 
-    {activeSkill === "Web Engineering" && (
-      <>
-        <p>I build scalable, production-ready web applications using modern React ecosystems. My focus is modular component design, predictable data flow, and performance across responsive systems.</p>
-        <p><b>Tech Stack</b></p>
-        <p>• React.js, Next.js (App Router)</p>
-        <p>• JavaScript</p>
-        <p>• RESTful APIs</p>
-        <p>• Firebase, Firestore</p>
-        <p>• Git/GitHub, Figma</p>
-      </>
-    )}
+   
+{activeSkill === "AI & Intelligent Systems" && (
+  <>
+    <p>I explore and build AI-powered applications using modern language models and agentic workflows. My focus spans generative AI fundamentals, intelligent document processing, local model deployment, and integrating AI capabilities into practical software systems.</p>
+    <p><b>AI & ML Stack</b></p>
+    <p>• Large Language Models (LLMs), Small Language Models (SLMs)</p>
+    <p>• Generative AI, NLP, Transformer Architecture</p>
+    <p>• Agentic AI, AI Agent Workflows, AG-UI Protocol</p>
+    <p>• CNNs, Autoencoders, VAEs, Diffusion Models</p>
+    <p>• Tokenization, N-gram Language Models, KL Divergence</p>
+    <p>• Ollama, Hugging Face, Python</p>
+    <p>• Document Intelligence, Local Model Inference</p>
+  </>
+)}
 
-    {activeSkill === "Mobile Systems" && (
-      <>
-        <p>I develop cross-platform mobile systems in Flutter with clean architecture and scalable state separation. My approach ensures smooth API integration and maintainable feature growth.</p>
-        <p><b>Tech Stack</b></p>
-        <p>• Dart (Flutter)</p>
-        <p>• Firebase</p>
-        <p>• RESTful APIs</p>
-        <p>• Clean Architecture principles</p>
-        <p>• Git/GitHub</p>
+{activeSkill === "Web Engineering" && (
+  <>
+    <p>I build scalable, production-ready web applications using modern React ecosystems. My focus is modular component design, predictable data flow, responsive interfaces, and performance across full-stack applications.</p>
+    <p><b>Tech Stack</b></p>
+    <p>• React.js, Next.js (App Router)</p>
+    <p>• JavaScript, TypeScript</p>
+    <p>• Tailwind CSS</p>
+    <p>• RESTful APIs, API Integration</p>
+    <p>• Firebase, Firestore</p>
+    <p>• Git/GitHub, Figma</p>
+  </>
+)}
 
-      </>
-    )}
+{activeSkill === "Backend & System Architecture" && (
+  <>
+    <p>I design backend systems focused on structured APIs, secure authentication, event-driven communication, and scalable database architecture. My experience includes building modular services and integrating enterprise AI capabilities into backend workflows.</p>
+    <p><b>Tech Stack</b></p>
+    <p>• Node.js, Express.js, Python</p>
+    <p>• PostgreSQL, SQL, Firebase</p>
+    <p>• Prisma ORM, Database Design</p>
+    <p>• JWT Authentication</p>
+    <p>• RESTful APIs, Event-Driven Architecture</p>
+    <p>• AG-UI, LLM Backend Integration</p>
+    <p>• Postman</p>
+  </>
+)}
 
-    {activeSkill === "Backend & Architecture" && (
-      <>
-        <p>I design backend systems focused on structured APIs, secure authentication, and scalable database architecture. My backend philosophy emphasizes modular services and efficient data modeling.</p>
-        <p><b>Tech Stack</b></p>
-        <p>• Node.js, Express.js</p>
-        <p>• PostgreSQL, SQL</p>
-        <p>• Prisma ORM</p>
-        <p>• JWT Authentication</p>
-        <p>• RESTful APIs</p>
-        <p>• Postman</p>
-      </>
-    )}
+{activeSkill === "Mobile Systems" && (
+  <>
+    <p>I develop cross-platform mobile applications in Flutter with clean architecture and scalable state separation. My approach ensures seamless API integration, responsive interfaces, and maintainable feature development.</p>
+    <p><b>Tech Stack</b></p>
+    <p>• Dart (Flutter)</p>
+    <p>• Firebase, Firestore</p>
+    <p>• RESTful APIs</p>
+    <p>• Clean Architecture Principles</p>
+    <p>• Cross-Platform Development</p>
+    <p>• Git/GitHub</p>
+  </>
+)}
 
-    {activeSkill === "Algorithms & Problem Solving" && (
-      <>
-        <p>Strong algorithmic reasoning drives my system design decisions. I apply data structures and complexity analysis to build efficient and scalable implementations.</p>
-        <p><b>Core Foundations</b></p>
-        <p>• C/C++</p>
-        <p>• Data Structures & Algorithms</p>
-        <p>• Object-Oriented Programming (OOPS)</p>
-        <p>• System Design</p>
-      </>
-    )}
+{activeSkill === "Algorithms & Problem Solving" && (
+  <>
+    <p>Strong algorithmic reasoning and computer science fundamentals drive my approach to software development. I apply data structures, complexity analysis, and object-oriented principles to develop efficient solutions and understand scalable system design.</p>
+    <p><b>Core Foundations</b></p>
+    <p>• C/C++, Python, JavaScript</p>
+    <p>• Data Structures & Algorithms</p>
+    <p>• Object-Oriented Programming (OOP)</p>
+    <p>• Operating Systems, DBMS</p>
+    <p>• Computer Networks</p>
+    <p>• System Design Fundamentals</p>
+    <p>• Problem Solving & Complexity Analysis</p>
+  </>
+)}
 
-    {activeSkill === "Tooling & Collaboration" && (
-      <>
-        <p>I value disciplined workflows, clean version control, and structured development cycles. My tooling ensures clarity, maintainability, and efficient collaboration.</p>
-        <p><b>Tools & Environment</b></p>
-        <p>• Prisma Studio</p>
-        <p>• Git/GitHub</p>
-        <p>• Figma</p>
-        <p>• Windows, Linux (Ubuntu) </p>
-        <p>• SDLC practices</p>
-      </>
-    )}
+{activeSkill === "Engineering Tools & Infrastructure" && (
+  <>
+    <p>I value disciplined development workflows, clean version control, and structured engineering practices. My tooling and environment support efficient development, debugging, collaboration, and deployment across software projects.</p>
+    <p><b>Tools & Environment</b></p>
+    <p>• Git/GitHub, Version Control</p>
+    <p>• Postman, Prisma Studio</p>
+    <p>• Figma</p>
+    <p>• Vercel, Deployment Workflows</p>
+    <p>• Ollama, Hugging Face</p>
+    <p>• Windows, Linux (Ubuntu)</p>
+    <p>• Software Development Life Cycle (SDLC)</p>
+  </>
+)}
 
   </div>
 </MacModal>
